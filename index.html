@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Devchitect - SEO, Accessibility & Media</title>
+    <meta
+      name="description"
+      content="SEO, Accessibility, and HTML Media Exercise"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Devchitect - SEO, Accessibility, &amp; Meta Tags</h1>
+      <p>Learning HTML5 with SEO and Accessibility in mind</p>
+    </header>
+    <section class="media">
+      <h2>Image Example</h2>
+      <figure>
+        <img src="example.jpg" alt="Beautiful mountain landscape" />
+        <figcaption>
+          Accessible image with alt text for SEO and screen
+        </figcaption>
+      </figure>
+    </section>
+    <section class="media">
+      <h2>Picture Example (Responsive Images)</h2>
+      <picture>
+        <source srcset="mountain-large.jpg" media="(min-width: 800px)" />
+        <source srcset="mountain-small.jpg" media="(max-width: 799px)" />
+        <img
+          src="mountain-small.jpg"
+          alt="Mountain view optimized for devices"
+        />
+      </picture>
+      <figcaption>
+        Using picture for responsive images - good for SEO &amp; performance.
+      </figcaption>
+    </section>
+    <section class="media">
+      <h2>Video Example</h2>
+      <video controls>
+        <source src="sample.mp4" type="video/mp4" />
+        <track
+          src="caption.vtt"
+          kind="subtitles"
+          srclang="en"
+          label="English"
+        />
+        Sorry, your browser doesn't support embedded videos.
+      </video>
+      <figcaption>
+        Video with captions - great for accessibility and SEO
+      </figcaption>
+    </section>
+    <section class="media">
+      <h2>Youtube Embed</h2>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/57sBqFMSjz4?si=1yzdZrMpPKa3Js-s"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+      <figcaption>Embedding Youtube with iframe.</figcaption>
+    </section>
+  </body>
+</html>
